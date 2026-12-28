@@ -1,0 +1,36 @@
+# Document processing
+pypdf
+
+# LangChain
+langchain
+langchain-core
+langchain-community
+langchain-text-splitters
+langchain-huggingface
+langchain-chroma
+langchain-groq
+
+# Embeddings and vector database
+sentence-transformers
+chromadb
+
+# Backend
+fastapi
+uvicorn
+pydantic
+pydantic-settings
+python-dotenv
+
+# User interface
+gradio
+
+# Exploration
+jupyter
+ipykernel
+pandas
+numpy
+matplotlib
+
+# Testing
+pytest
+httpx
